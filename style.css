@@ -1,0 +1,51 @@
+* {
+    background-color: #028b84;
+}
+
+.btn {
+    height: 100px;
+    width: 100px;
+    background-color: blanchedalmond;
+    border-radius: 10px;
+    font-size: 50px;
+    text-align: center;   /* centers text horizontally */
+    line-height: 100px;   /* same as height → centers text vertically */
+    cursor: pointer;
+    margin-bottom: 10px;
+    margin-right: 10px;
+}
+
+/* ✅ arrange as centered 3×3 grid */
+#game {
+    width: 350px;
+    margin: 5% auto;        /* center horizontally */
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    justify-content: center;
+}
+
+main {
+    text-align: center;
+}
+
+h1 {
+    color: black;
+    font-size: xx-large;
+    font-weight: bolder;
+}
+
+#reset {
+    text-align: center;
+    color: white;
+    background-color: rgba(219, 51, 9, 0.864);
+    display: inline-block;
+    height: 50px;
+    width: 150px;
+    font-size: xx-large;
+    font-weight: 500;
+    margin-top: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
